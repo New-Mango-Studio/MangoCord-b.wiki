@@ -59,8 +59,8 @@ Prevents the invalid use of packets by bots and accounts by using a counter call
 
 GeyserMC
 
-Set the GeyserMC configuration option “disable-compression” to false to fix compatibility with FlameCord.
+Set the GeyserMC configuration option “disable-compression” to false to fix compatibility with MangoCord.
 
 ViaVersion
 
-Run ViaVersion on all Spigot/Paper servers instead of BungeeCord to allow new versions to join your server. This has to be done for ViaVersion to work with FlameCord to not have performance or bots cause high cpu usage on your server.
+Run ViaVersion on all Spigot/Paper servers instead of BungeeCord to allow new versions to join your server. This has to be done for ViaVersion to work with MangoCord to not have performance or bots cause high cpu usage on your server.
